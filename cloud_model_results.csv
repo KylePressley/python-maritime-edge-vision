@@ -1,0 +1,211 @@
+filename,true_class,gpt4o_present,gpt4o_type,gpt4o_orientation,gemini_present,gemini_type,gemini_orientation,claude_present,claude_type,claude_orientation
+006327.jpg,ore carrier,False,unknown,unknown,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+005573.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,unknown,True,bulk cargo carrier,port side
+001189.jpg,ore carrier,True,other,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+005653.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,unknown,True,bulk cargo carrier,port side
+005336.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003408.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+000040.jpg,ore carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+001171.jpg,ore carrier,True,other,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+000068.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,other,starboard bow,True,bulk cargo carrier,port side
+003176.jpg,ore carrier,True,other,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005710.jpg,ore carrier,True,general cargo ship,port side,True,bulk cargo carrier,stern toward camera,True,general cargo ship,port side
+003147.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+005606.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+000412.jpg,ore carrier,True,unknown,port side,True,other,starboard side,False,other,unknown
+001140.jpg,ore carrier,True,general cargo ship,port side,True,bulk cargo carrier,starboard side,True,general cargo ship,port side
+005698.jpg,ore carrier,True,ore carrier,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+001283.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+000103.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003204.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,unknown,True,bulk cargo carrier,port side
+006324.jpg,ore carrier,False,unknown,unknown,True,bulk cargo carrier,starboard side,False,other,unknown
+003128.jpg,ore carrier,True,other,port side,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+001176.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003136.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005633.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+003221.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005531.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+001066.jpg,ore carrier,True,other,port side,True,other,starboard side,True,bulk cargo carrier,port side
+005579.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005397.jpg,ore carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+005373.jpg,ore carrier,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+006466.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+001191.jpg,ore carrier,False,other,unknown,True,other,unknown,True,fishing boat,port side
+003168.jpg,ore carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003127.jpg,ore carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+000173.jpg,ore carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard side,True,general cargo ship,port side
+006111.jpg,bulk cargo carrier,True,general cargo ship,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+006459.jpg,bulk cargo carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+006525.jpg,bulk cargo carrier,False,unknown,unknown,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+006486.jpg,bulk cargo carrier,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port bow
+005134.jpg,bulk cargo carrier,True,general cargo ship,starboard side,True,other,starboard side,True,bulk cargo carrier,port side
+001479.jpg,bulk cargo carrier,True,other,port bow,True,general cargo ship,starboard side,False,other,unknown
+001423.jpg,bulk cargo carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+006135.jpg,bulk cargo carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+000772.jpg,bulk cargo carrier,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+006526.jpg,bulk cargo carrier,True,other,starboard side,True,general cargo ship,unknown,True,bulk cargo carrier,port side
+006101.jpg,bulk cargo carrier,True,general cargo ship,starboard bow,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+000745.jpg,bulk cargo carrier,True,ore carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003786.jpg,bulk cargo carrier,True,other,starboard bow,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+006547.jpg,bulk cargo carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003799.jpg,bulk cargo carrier,True,general cargo ship,port bow,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+003477.jpg,bulk cargo carrier,True,bulk cargo carrier,port bow,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+000707.jpg,bulk cargo carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+001370.jpg,bulk cargo carrier,True,general cargo ship,starboard side,True,general cargo ship,port bow,True,bulk cargo carrier,port bow
+006498.jpg,bulk cargo carrier,True,other,starboard side,True,other,port side,True,bulk cargo carrier,port side
+006402.jpg,bulk cargo carrier,True,fishing boat,port side,True,other,starboard bow,True,bulk cargo carrier,port side
+006163.jpg,bulk cargo carrier,True,general cargo ship,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard side
+001298.jpg,bulk cargo carrier,True,other,port side,True,bulk cargo carrier,starboard bow,True,fishing boat,bow toward camera
+003744.jpg,bulk cargo carrier,True,general cargo ship,port side,True,general cargo ship,port side,True,bulk cargo carrier,starboard side
+003533.jpg,bulk cargo carrier,True,bulk cargo carrier,port bow,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+001496.jpg,bulk cargo carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+000694.jpg,bulk cargo carrier,True,other,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+003538.jpg,bulk cargo carrier,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard side
+003482.jpg,bulk cargo carrier,True,bulk cargo carrier,stern toward camera,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+006116.jpg,bulk cargo carrier,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+000748.jpg,bulk cargo carrier,True,general cargo ship,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+003763.jpg,bulk cargo carrier,True,other,starboard bow,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+000816.jpg,bulk cargo carrier,True,general cargo ship,starboard bow,True,general cargo ship,starboard side,True,fishing boat,port side
+006061.jpg,bulk cargo carrier,True,general cargo ship,port side,True,general cargo ship,port bow,True,bulk cargo carrier,port side
+003489.jpg,bulk cargo carrier,True,general cargo ship,starboard bow,True,general cargo ship,starboard bow,True,bulk cargo carrier,port bow
+006160.jpg,bulk cargo carrier,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005062.jpg,general cargo ship,True,other,starboard side,True,bulk cargo carrier,stern toward camera,True,general cargo ship,port side
+001973.jpg,general cargo ship,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port bow
+005858.jpg,general cargo ship,True,general cargo ship,port side,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+000569.jpg,general cargo ship,True,general cargo ship,starboard bow,True,bulk cargo carrier,stern toward camera,True,bulk cargo carrier,port side
+005817.jpg,general cargo ship,True,other,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+000626.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,port side,True,general cargo ship,starboard side
+000567.jpg,general cargo ship,True,other,starboard side,True,general cargo ship,stern toward camera,True,bulk cargo carrier,port side
+004834.jpg,general cargo ship,True,general cargo ship,starboard side,True,other,port bow,True,bulk cargo carrier,port side
+004989.jpg,general cargo ship,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port bow
+004958.jpg,general cargo ship,True,general cargo ship,starboard side,True,other,starboard side,True,bulk cargo carrier,port side
+000628.jpg,general cargo ship,True,other,port side,True,general cargo ship,port side,True,bulk cargo carrier,port side
+005039.jpg,general cargo ship,True,bulk cargo carrier,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+005014.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+002024.jpg,general cargo ship,True,bulk cargo carrier,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+005940.jpg,general cargo ship,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+000497.jpg,general cargo ship,True,general cargo ship,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+005038.jpg,general cargo ship,True,ore carrier,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+000591.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+005970.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard side,True,general cargo ship,port side
+004654.jpg,general cargo ship,True,ore carrier,starboard bow,True,bulk cargo carrier,starboard bow,True,general cargo ship,starboard bow
+001948.jpg,general cargo ship,True,container ship,port bow,True,container ship,starboard bow,True,container ship,port side
+002070.jpg,general cargo ship,True,general cargo ship,port side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,starboard side
+005057.jpg,general cargo ship,True,bulk cargo carrier,port side,True,general cargo ship,port side,True,bulk cargo carrier,port side
+004722.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,starboard side
+005976.jpg,general cargo ship,True,general cargo ship,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+004661.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,port bow,True,bulk cargo carrier,port side
+004901.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port side
+002062.jpg,general cargo ship,True,general cargo ship,port bow,True,general cargo ship,port bow,True,bulk cargo carrier,port side
+005877.jpg,general cargo ship,True,bulk cargo carrier,port side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+004651.jpg,general cargo ship,True,other,starboard bow,True,bulk cargo carrier,starboard bow,True,bulk cargo carrier,port bow
+004710.jpg,general cargo ship,True,general cargo ship,port side,True,general cargo ship,port bow,True,general cargo ship,port side
+002029.jpg,general cargo ship,True,general cargo ship,port side,True,general cargo ship,port bow,True,bulk cargo carrier,port bow
+004815.jpg,general cargo ship,True,general cargo ship,starboard bow,True,general cargo ship,starboard bow,True,bulk cargo carrier,port side
+005865.jpg,general cargo ship,True,general cargo ship,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+004766.jpg,general cargo ship,True,general cargo ship,starboard side,True,general cargo ship,starboard bow,True,general cargo ship,port side
+004142.jpg,container ship,True,other,bow toward camera,True,general cargo ship,unknown,True,bulk cargo carrier,port side
+001842.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+001689.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,container ship,port side
+003862.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+001704.jpg,container ship,True,container ship,port side,True,container ship,unknown,True,container ship,port side
+004035.jpg,container ship,True,container ship,starboard bow,True,container ship,port side,True,container ship,port side
+004069.jpg,container ship,True,container ship,port side,True,container ship,port side,True,general cargo ship,port side
+001715.jpg,container ship,True,container ship,port side,True,container ship,port bow,True,container ship,port side
+006903.jpg,container ship,True,container ship,starboard side,True,container ship,stern toward camera,True,bulk cargo carrier,bow toward camera
+006199.jpg,container ship,True,container ship,starboard side,True,container ship,starboard side,True,bulk cargo carrier,starboard side
+004147.jpg,container ship,True,general cargo ship,port bow,True,passenger ship,bow toward camera,True,general cargo ship,port side
+001710.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,container ship,port side
+003986.jpg,container ship,True,general cargo ship,port side,True,general cargo ship,starboard side,True,bulk cargo carrier,port side
+003942.jpg,container ship,True,container ship,port bow,True,container ship,starboard bow,True,container ship,port bow
+004111.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+001833.jpg,container ship,True,container ship,port side,True,container ship,starboard side,True,container ship,port side
+001787.jpg,container ship,True,container ship,starboard side,True,container ship,starboard side,True,container ship,starboard side
+000880.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+001712.jpg,container ship,True,container ship,port side,True,container ship,starboard bow,True,container ship,port side
+006204.jpg,container ship,True,container ship,port side,True,container ship,starboard bow,True,bulk cargo carrier,port side
+004055.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,container ship,port side
+001838.jpg,container ship,True,container ship,port side,True,container ship,port side,True,bulk cargo carrier,port side
+000838.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,bulk cargo carrier,port side
+004039.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+006206.jpg,container ship,True,container ship,port side,True,container ship,port bow,True,bulk cargo carrier,port side
+001840.jpg,container ship,True,container ship,starboard side,True,container ship,starboard side,True,bulk cargo carrier,port side
+006939.jpg,container ship,True,container ship,starboard bow,True,container ship,port bow,True,container ship,port side
+004120.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+001720.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+004070.jpg,container ship,True,container ship,port side,True,container ship,port side,True,general cargo ship,port side
+001815.jpg,container ship,True,container ship,port side,True,container ship,starboard side,True,container ship,port side
+003992.jpg,container ship,True,container ship,port side,True,container ship,port side,True,container ship,port side
+003899.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,bulk cargo carrier,port side
+001707.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,container ship,port side
+006934.jpg,container ship,True,container ship,starboard side,True,container ship,port side,True,general cargo ship,port side
+004417.jpg,fishing boat,True,other,starboard side,True,bulk cargo carrier,starboard side,True,bulk cargo carrier,port side
+006823.jpg,fishing boat,True,fishing boat,starboard side,True,general cargo ship,port side,True,general cargo ship,starboard side
+005237.jpg,fishing boat,True,bulk cargo carrier,port side,True,bulk cargo carrier,port bow,True,fishing boat,port side
+006858.jpg,fishing boat,True,fishing boat,port side,True,other,port side,True,fishing boat,port side
+006996.jpg,fishing boat,True,other,port side,True,other,starboard side,True,fishing boat,port side
+004336.jpg,fishing boat,True,general cargo ship,starboard side,True,general cargo ship,starboard side,True,general cargo ship,port side
+004397.jpg,fishing boat,True,fishing boat,port side,True,fishing boat,port bow,True,fishing boat,port side
+004402.jpg,fishing boat,True,fishing boat,port bow,True,fishing boat,port side,True,fishing boat,port side
+004242.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,starboard side,True,bulk cargo carrier,port side
+004335.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,port side,True,general cargo ship,port side
+004333.jpg,fishing boat,True,general cargo ship,starboard bow,True,general cargo ship,starboard bow,True,fishing boat,starboard side
+004357.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,port side,True,bulk cargo carrier,starboard side
+006857.jpg,fishing boat,True,fishing boat,starboard side,True,fishing boat,unknown,True,general cargo ship,starboard side
+004353.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,port bow,True,general cargo ship,port side
+006815.jpg,fishing boat,True,fishing boat,starboard side,True,other,port bow,True,general cargo ship,port side
+006991.jpg,fishing boat,True,other,starboard side,True,other,port bow,True,passenger ship,port side
+001922.jpg,fishing boat,True,other,port side,True,other,port side,True,bulk cargo carrier,starboard side
+006730.jpg,fishing boat,True,fishing boat,port side,True,general cargo ship,port side,True,general cargo ship,port side
+005263.jpg,fishing boat,True,other,starboard side,True,other,starboard side,True,general cargo ship,port side
+006714.jpg,fishing boat,True,fishing boat,starboard side,True,fishing boat,starboard side,True,general cargo ship,port side
+005259.jpg,fishing boat,True,other,starboard side,True,other,starboard side,True,bulk cargo carrier,port side
+006722.jpg,fishing boat,True,other,port side,True,other,port side,True,general cargo ship,port side
+006999.jpg,fishing boat,True,other,port side,True,other,port side,True,general cargo ship,port side
+006265.jpg,fishing boat,True,other,port side,True,other,port side,True,general cargo ship,port side
+004318.jpg,fishing boat,True,fishing boat,port side,True,fishing boat,port side,True,general cargo ship,starboard side
+006842.jpg,fishing boat,True,fishing boat,port side,True,bulk cargo carrier,port side,True,bulk cargo carrier,port side
+004319.jpg,fishing boat,True,fishing boat,port side,True,general cargo ship,starboard side,True,general cargo ship,port side
+006785.jpg,fishing boat,True,fishing boat,starboard side,True,fishing boat,port side,True,fishing boat,starboard side
+006754.jpg,fishing boat,True,fishing boat,starboard side,True,general cargo ship,port side,True,fishing boat,port side
+004342.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,port side,True,general cargo ship,port side
+006988.jpg,fishing boat,True,other,port side,True,other,port side,True,passenger ship,starboard side
+004381.jpg,fishing boat,True,fishing boat,starboard side,True,fishing boat,port side,True,general cargo ship,port side
+005310.jpg,fishing boat,True,general cargo ship,port side,True,general cargo ship,starboard side,True,fishing boat,starboard side
+005261.jpg,fishing boat,True,other,starboard side,True,other,port side,True,general cargo ship,port side
+006826.jpg,fishing boat,True,general cargo ship,port bow,True,other,port bow,True,general cargo ship,port side
+006616.jpg,passenger ship,True,other,port side,True,other,port side,True,passenger ship,port side
+001008.jpg,passenger ship,True,passenger ship,starboard bow,True,passenger ship,port side,True,passenger ship,starboard side
+004571.jpg,passenger ship,True,other,starboard side,True,passenger ship,port side,True,passenger ship,port side
+006644.jpg,passenger ship,True,passenger ship,port bow,True,passenger ship,port side,True,passenger ship,port side
+006279.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port side,True,passenger ship,port side
+006610.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,starboard side,True,passenger ship,port side
+006632.jpg,passenger ship,True,other,starboard side,True,other,starboard side,True,passenger ship,port side
+006592.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port side,True,passenger ship,port side
+001017.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port side,True,passenger ship,starboard side
+004508.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,starboard side,True,passenger ship,port side
+006605.jpg,passenger ship,True,fishing boat,port side,True,other,port side,True,passenger ship,port side
+006673.jpg,passenger ship,True,passenger ship,starboard bow,True,passenger ship,starboard side,True,passenger ship,port side
+006691.jpg,passenger ship,True,other,port side,True,other,port side,True,passenger ship,starboard side
+006662.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port side,True,passenger ship,port side
+006299.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,starboard side,True,passenger ship,starboard side
+004560.jpg,passenger ship,True,other,port side,True,other,starboard side,True,general cargo ship,port side
+006629.jpg,passenger ship,True,passenger ship,starboard side,True,other,starboard side,True,passenger ship,port side
+001029.jpg,passenger ship,True,other,port side,True,other,starboard side,True,passenger ship,port side
+004589.jpg,passenger ship,True,other,port side,True,other,port side,True,other,port side
+002099.jpg,passenger ship,True,other,port side,True,other,port side,True,passenger ship,starboard side
+006696.jpg,passenger ship,True,other,starboard side,True,other,port side,True,passenger ship,port side
+001033.jpg,passenger ship,True,other,starboard side,True,other,port side,True,passenger ship,port side
+006282.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port side,True,passenger ship,starboard side
+006577.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,starboard side,True,passenger ship,port side
+004511.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,starboard side,True,passenger ship,port bow
+006286.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,starboard bow,True,passenger ship,starboard side
+006766.jpg,passenger ship,True,other,port side,True,other,starboard bow,True,passenger ship,starboard side
+006706.jpg,passenger ship,True,other,starboard side,True,other,starboard bow,True,passenger ship,port side
+001018.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,port side,True,passenger ship,port bow
+006589.jpg,passenger ship,True,other,port side,True,other,port side,True,passenger ship,port side
+006609.jpg,passenger ship,True,passenger ship,port side,True,passenger ship,port bow,True,passenger ship,port side
+004590.jpg,passenger ship,True,other,port side,True,other,port side,True,other,starboard side
+006572.jpg,passenger ship,True,passenger ship,starboard side,True,passenger ship,port side,True,passenger ship,port side
+006649.jpg,passenger ship,True,other,port side,True,passenger ship,port side,True,passenger ship,starboard side
+006674.jpg,passenger ship,True,passenger ship,port bow,True,passenger ship,port side,True,passenger ship,port side

@@ -1,0 +1,211 @@
+filename,true_class,yolo_present,yolo_type,yolo_orientation,yolo_confidence,qwen_present,qwen_type,qwen_orientation
+006327.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+005573.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001189.jpg,ore carrier,False,,unknown,0.0,True,general cargo ship,unknown
+005653.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005336.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003408.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+000040.jpg,ore carrier,True,boat,port side,0.2865336835384369,True,bulk cargo carrier,port bow
+001171.jpg,ore carrier,True,boat,port bow,0.45699068903923035,True,bulk cargo carrier,port bow
+000068.jpg,ore carrier,True,boat,port side,0.3214154839515686,True,bulk cargo carrier,port bow
+003176.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005710.jpg,ore carrier,True,boat,port bow,0.26104989647865295,True,bulk cargo carrier,port bow
+003147.jpg,ore carrier,True,boat,port bow,0.6197711229324341,True,bulk cargo carrier,port bow
+005606.jpg,ore carrier,True,boat,port bow,0.27133578062057495,True,bulk cargo carrier,port bow
+000412.jpg,ore carrier,False,,unknown,0.0,True,general cargo ship,unknown
+001140.jpg,ore carrier,True,boat,port bow,0.25017088651657104,True,bulk cargo carrier,unknown
+005698.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001283.jpg,ore carrier,False,,unknown,0.0,True,general cargo ship,unknown
+000103.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003204.jpg,ore carrier,True,boat,port bow,0.47552967071533203,True,bulk cargo carrier,port bow
+006324.jpg,ore carrier,False,,unknown,0.0,True,general cargo ship,unknown
+003128.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001176.jpg,ore carrier,True,boat,port bow,0.3526584208011627,True,bulk cargo carrier,port bow
+003136.jpg,ore carrier,True,boat,port side,0.5865764617919922,True,bulk cargo carrier,port bow
+005633.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003221.jpg,ore carrier,True,boat,port side,0.2512054443359375,True,bulk cargo carrier,port bow
+005531.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+001066.jpg,ore carrier,True,boat,port side,0.37280550599098206,True,general cargo ship,unknown
+005579.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005397.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+005373.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006466.jpg,ore carrier,True,boat,port side,0.25746870040893555,True,bulk cargo carrier,port bow
+001191.jpg,ore carrier,False,,unknown,0.0,True,general cargo ship,unknown
+003168.jpg,ore carrier,True,boat,port bow,0.5537598133087158,True,bulk cargo carrier,port bow
+003127.jpg,ore carrier,True,boat,bow toward camera,0.34852516651153564,True,bulk cargo carrier,port bow
+000173.jpg,ore carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006111.jpg,bulk cargo carrier,True,boat,port side,0.45671358704566956,True,bulk cargo carrier,port bow
+006459.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006525.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+006486.jpg,bulk cargo carrier,True,boat,port side,0.2728670835494995,True,bulk cargo carrier,port bow
+005134.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001479.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+001423.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006135.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+000772.jpg,bulk cargo carrier,True,boat,port side,0.31149107217788696,True,bulk cargo carrier,port bow
+006526.jpg,bulk cargo carrier,True,boat,port side,0.26756009459495544,True,bulk cargo carrier,port bow
+006101.jpg,bulk cargo carrier,True,boat,port bow,0.39254602789878845,True,bulk cargo carrier,port bow
+000745.jpg,bulk cargo carrier,True,boat,port side,0.3370423913002014,True,bulk cargo carrier,port bow
+003786.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006547.jpg,bulk cargo carrier,True,boat,port side,0.39005011320114136,True,bulk cargo carrier,port bow
+003799.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003477.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+000707.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001370.jpg,bulk cargo carrier,True,boat,port side,0.3571386933326721,True,bulk cargo carrier,port bow
+006498.jpg,bulk cargo carrier,True,boat,port side,0.5035814642906189,True,general cargo ship,port bow
+006402.jpg,bulk cargo carrier,True,boat,port bow,0.3686218559741974,True,bulk cargo carrier,port bow
+006163.jpg,bulk cargo carrier,True,boat,port side,0.5845435261726379,True,bulk cargo carrier,port bow
+001298.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,unknown
+003744.jpg,bulk cargo carrier,True,boat,port side,0.42189696431159973,True,bulk cargo carrier,port bow
+003533.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001496.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+000694.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003538.jpg,bulk cargo carrier,True,boat,bow toward camera,0.2517256438732147,True,bulk cargo carrier,port bow
+003482.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006116.jpg,bulk cargo carrier,True,boat,port side,0.6158949732780457,True,bulk cargo carrier,port bow
+000748.jpg,bulk cargo carrier,True,boat,port bow,0.3253735899925232,True,bulk cargo carrier,port bow
+003763.jpg,bulk cargo carrier,True,boat,port side,0.35596418380737305,True,bulk cargo carrier,port bow
+000816.jpg,bulk cargo carrier,True,boat,bow toward camera,0.35837236046791077,True,bulk cargo carrier,port bow
+006061.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003489.jpg,bulk cargo carrier,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006160.jpg,bulk cargo carrier,True,boat,port side,0.6173170804977417,True,bulk cargo carrier,port bow
+005062.jpg,general cargo ship,True,boat,port side,0.3882483243942261,True,general cargo ship,unknown
+001973.jpg,general cargo ship,True,boat,port bow,0.42473214864730835,True,bulk cargo carrier,port bow
+005858.jpg,general cargo ship,True,boat,port side,0.5434492230415344,True,bulk cargo carrier,port bow
+000569.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005817.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,unknown
+000626.jpg,general cargo ship,True,boat,port bow,0.2889935374259949,True,bulk cargo carrier,port bow
+000567.jpg,general cargo ship,True,boat,port side,0.33604907989501953,True,bulk cargo carrier,port bow
+004834.jpg,general cargo ship,True,boat,port bow,0.38828045129776,True,bulk cargo carrier,port bow
+004989.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004958.jpg,general cargo ship,True,boat,bow toward camera,0.6021211743354797,True,bulk cargo carrier,port bow
+000628.jpg,general cargo ship,True,boat,port side,0.35320353507995605,True,bulk cargo carrier,port bow
+005039.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005014.jpg,general cargo ship,True,boat,port bow,0.32398721575737,True,bulk cargo carrier,port bow
+002024.jpg,general cargo ship,True,boat,port side,0.5837318301200867,True,bulk cargo carrier,port bow
+005940.jpg,general cargo ship,True,boat,port side,0.44012942910194397,True,bulk cargo carrier,port bow
+000497.jpg,general cargo ship,True,boat,port side,0.3524407148361206,True,bulk cargo carrier,port bow
+005038.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+000591.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+005970.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004654.jpg,general cargo ship,True,boat,port bow,0.4598236083984375,True,bulk cargo carrier,port bow
+001948.jpg,general cargo ship,True,boat,port side,0.3732808232307434,True,bulk cargo carrier,port bow
+002070.jpg,general cargo ship,True,boat,port bow,0.5598174929618835,True,general cargo ship,port bow
+005057.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004722.jpg,general cargo ship,True,boat,bow toward camera,0.5063968896865845,True,bulk cargo carrier,port bow
+005976.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004661.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004901.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+002062.jpg,general cargo ship,True,boat,port bow,0.4929768741130829,True,bulk cargo carrier,port bow
+005877.jpg,general cargo ship,True,boat,port side,0.39876624941825867,True,bulk cargo carrier,port bow
+004651.jpg,general cargo ship,True,boat,port bow,0.40786904096603394,True,bulk cargo carrier,port bow
+004710.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+002029.jpg,general cargo ship,True,boat,port bow,0.38006797432899475,True,bulk cargo carrier,port bow
+004815.jpg,general cargo ship,True,boat,port bow,0.5558578968048096,True,bulk cargo carrier,port bow
+005865.jpg,general cargo ship,True,boat,port side,0.2924026548862457,True,bulk cargo carrier,port bow
+004766.jpg,general cargo ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004142.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001842.jpg,container ship,True,boat,port side,0.546438455581665,True,bulk cargo carrier,port bow
+001689.jpg,container ship,True,boat,port side,0.6093246936798096,True,container ship,port bow
+003862.jpg,container ship,True,boat,port side,0.6919951438903809,True,bulk cargo carrier,port bow
+001704.jpg,container ship,True,boat,port side,0.571068525314331,True,container ship,port bow
+004035.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+004069.jpg,container ship,True,boat,port side,0.6020529270172119,True,bulk cargo carrier,port bow
+001715.jpg,container ship,True,boat,port side,0.6096730828285217,True,container ship,port bow
+006903.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+006199.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+004147.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001710.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+003986.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+003942.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+004111.jpg,container ship,True,boat,port side,0.5064159631729126,True,bulk cargo carrier,port bow
+001833.jpg,container ship,True,boat,port side,0.3093832731246948,True,bulk cargo carrier,unknown
+001787.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+000880.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+001712.jpg,container ship,True,boat,port side,0.4276537001132965,True,container ship,port bow
+006204.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,unknown
+004055.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+001838.jpg,container ship,True,boat,port side,0.3416086733341217,True,bulk cargo carrier,port bow
+000838.jpg,container ship,True,boat,port bow,0.48483291268348694,True,bulk cargo carrier,port bow
+004039.jpg,container ship,True,boat,port side,0.3616190254688263,True,container ship,port bow
+006206.jpg,container ship,False,,unknown,0.0,True,bulk cargo carrier,port bow
+001840.jpg,container ship,True,boat,port side,0.5253992676734924,True,bulk cargo carrier,port bow
+006939.jpg,container ship,True,boat,port side,0.8030330538749695,True,bulk cargo carrier,port bow
+004120.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+001720.jpg,container ship,False,,unknown,0.0,True,container ship,port bow
+004070.jpg,container ship,True,boat,port side,0.6499966382980347,True,bulk cargo carrier,port bow
+001815.jpg,container ship,True,boat,port side,0.38867485523223877,True,container ship,port bow
+003992.jpg,container ship,True,boat,port side,0.47822850942611694,True,bulk cargo carrier,port bow
+003899.jpg,container ship,True,boat,port side,0.5010666847229004,True,bulk cargo carrier,port bow
+001707.jpg,container ship,True,boat,port side,0.2924898862838745,True,container ship,port bow
+006934.jpg,container ship,True,boat,port side,0.5481297969818115,True,bulk cargo carrier,port bow
+004417.jpg,fishing boat,True,boat,port side,0.6684635877609253,True,bulk cargo carrier,port bow
+006823.jpg,fishing boat,True,boat,port side,0.7806690335273743,True,general cargo ship,port bow
+005237.jpg,fishing boat,True,boat,port side,0.3544902503490448,True,general cargo ship,unknown
+006858.jpg,fishing boat,True,boat,port side,0.4361250102519989,True,fishing boat,port bow
+006996.jpg,fishing boat,True,boat,port side,0.3210729956626892,True,general cargo ship,port bow
+004336.jpg,fishing boat,True,boat,port side,0.6994689702987671,True,bulk cargo carrier,port bow
+004397.jpg,fishing boat,True,boat,port side,0.7374171018600464,True,fishing boat,port bow
+004402.jpg,fishing boat,True,boat,port side,0.8540931940078735,True,general cargo ship,port bow
+004242.jpg,fishing boat,True,boat,port side,0.32509899139404297,True,bulk cargo carrier,port bow
+004335.jpg,fishing boat,True,boat,port side,0.8169201016426086,True,bulk cargo carrier,port bow
+004333.jpg,fishing boat,True,boat,port side,0.6113407611846924,True,general cargo ship,port bow
+004357.jpg,fishing boat,True,boat,port side,0.8081825375556946,True,bulk cargo carrier,port bow
+006857.jpg,fishing boat,True,boat,port side,0.5501471757888794,True,fishing boat,port bow
+004353.jpg,fishing boat,True,boat,port side,0.717430830001831,True,bulk cargo carrier,port bow
+006815.jpg,fishing boat,True,boat,port side,0.7870030403137207,True,general cargo ship,port bow
+006991.jpg,fishing boat,True,boat,port side,0.4981739819049835,True,general cargo ship,port bow
+001922.jpg,fishing boat,True,boat,port side,0.4774809181690216,True,general cargo ship,port bow
+006730.jpg,fishing boat,True,boat,port bow,0.6126589179039001,True,general cargo ship,port bow
+005263.jpg,fishing boat,False,,unknown,0.0,True,general cargo ship,port bow
+006714.jpg,fishing boat,True,boat,port side,0.535896360874176,True,general cargo ship,port bow
+005259.jpg,fishing boat,True,boat,port side,0.3397933542728424,True,general cargo ship,port bow
+006722.jpg,fishing boat,True,boat,port side,0.8403763175010681,True,bulk cargo carrier,port bow
+006999.jpg,fishing boat,True,boat,port side,0.557888388633728,True,general cargo ship,port bow
+006265.jpg,fishing boat,True,boat,port side,0.7095826864242554,True,general cargo ship,port bow
+004318.jpg,fishing boat,True,boat,port side,0.6170812249183655,True,general cargo ship,port bow
+006842.jpg,fishing boat,True,boat,port side,0.6117580533027649,True,general cargo ship,port bow
+004319.jpg,fishing boat,True,boat,port side,0.5548262000083923,True,bulk cargo carrier,port bow
+006785.jpg,fishing boat,True,boat,port side,0.7982267737388611,True,bulk cargo carrier,port bow
+006754.jpg,fishing boat,True,boat,port side,0.7739002108573914,True,general cargo ship,port bow
+004342.jpg,fishing boat,True,boat,port side,0.8317878842353821,True,bulk cargo carrier,port bow
+006988.jpg,fishing boat,True,boat,port side,0.28781434893608093,True,general cargo ship,port bow
+004381.jpg,fishing boat,True,boat,port side,0.5634647607803345,True,general cargo ship,port bow
+005310.jpg,fishing boat,True,boat,port side,0.5361514091491699,True,general cargo ship,port bow
+005261.jpg,fishing boat,True,boat,port bow,0.36218079924583435,True,general cargo ship,port bow
+006826.jpg,fishing boat,True,boat,port side,0.7016751766204834,True,general cargo ship,port bow
+006616.jpg,passenger ship,True,boat,port side,0.3779488503932953,True,fishing boat,port bow
+001008.jpg,passenger ship,True,boat,port side,0.34376436471939087,True,general cargo ship,port bow
+004571.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,port bow
+006644.jpg,passenger ship,True,boat,port bow,0.5407071709632874,True,general cargo ship,unknown
+006279.jpg,passenger ship,False,,unknown,0.0,True,passenger ship,port bow
+006610.jpg,passenger ship,True,boat,port side,0.5272554755210876,True,passenger ship,port bow
+006632.jpg,passenger ship,False,,unknown,0.0,True,fishing boat,port bow
+006592.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,unknown
+001017.jpg,passenger ship,True,boat,port side,0.30278655886650085,True,passenger ship,port bow
+004508.jpg,passenger ship,True,boat,port side,0.4758222997188568,True,passenger ship,port bow
+006605.jpg,passenger ship,True,boat,port side,0.5785802602767944,True,general cargo ship,port bow
+006673.jpg,passenger ship,True,boat,port side,0.5872142314910889,True,passenger ship,port bow
+006691.jpg,passenger ship,True,boat,port side,0.406047523021698,True,general cargo ship,port bow
+006662.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,port bow
+006299.jpg,passenger ship,True,boat,port side,0.38894280791282654,True,passenger ship,port bow
+004560.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,unknown
+006629.jpg,passenger ship,True,boat,port side,0.37378138303756714,True,general cargo ship,unknown
+001029.jpg,passenger ship,True,boat,port side,0.251288503408432,True,general cargo ship,port bow
+004589.jpg,passenger ship,True,boat,port side,0.6178256869316101,True,general cargo ship,port bow
+002099.jpg,passenger ship,True,boat,port side,0.4335033893585205,True,general cargo ship,port bow
+006696.jpg,passenger ship,True,boat,port side,0.6166563630104065,True,general cargo ship,port bow
+001033.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,port bow
+006282.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,port bow
+006577.jpg,passenger ship,True,boat,port side,0.45843061804771423,True,general cargo ship,port bow
+004511.jpg,passenger ship,False,,unknown,0.0,True,passenger ship,port bow
+006286.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,unknown
+006766.jpg,passenger ship,True,boat,port bow,0.7435489892959595,True,general cargo ship,port bow
+006706.jpg,passenger ship,True,boat,port side,0.38133636116981506,True,general cargo ship,port bow
+001018.jpg,passenger ship,True,boat,port side,0.3607819378376007,True,passenger ship,port bow
+006589.jpg,passenger ship,True,boat,port side,0.4321565330028534,True,fishing boat,port bow
+006609.jpg,passenger ship,True,boat,port side,0.28037330508232117,True,general cargo ship,port bow
+004590.jpg,passenger ship,False,,unknown,0.0,True,general cargo ship,port bow
+006572.jpg,passenger ship,True,boat,port side,0.42250487208366394,True,passenger ship,port bow
+006649.jpg,passenger ship,True,boat,port side,0.7193884253501892,True,passenger ship,port bow
+006674.jpg,passenger ship,True,boat,port bow,0.27953165769577026,True,passenger ship,port bow

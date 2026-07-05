@@ -1,0 +1,18 @@
+# Final report - never upload to GitHub
+CS543_ECE549 Project Final Report.pdf
+*.pdf
+
+*.zip
+SeaShips%287000%29
+SeaShips(7000)
+SeaShips7000
+feature_distributions.png
+subset_sanity_check.png
+seaships_full.csv
+.env
+yolov8n.pt
+failure_analysis.png
+hard_images.png
+model_accuracy.png
+per_class_accuracy.png
+qualitative_case_studies.png
